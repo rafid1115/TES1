@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FlirtAssistant</string>
+    <string name="accessibility_description">FlirtAssistant קורא טקסט משיחות כדי להציע תגובות פלרטטניות. האפליקציה אינה שולחת את השיחות לאף מקום ללא אישורך.</string>
+</resources>
